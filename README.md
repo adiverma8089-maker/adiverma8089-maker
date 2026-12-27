@@ -36,6 +36,9 @@ Email Me 👉 ✉️ **adiverma8089@gmail.com** For Collaboration/Project or Any
 ---
 [![](https://komarev.com/ghpvc/?username=adiverma8089-maker&icon=0&color=0)](https://visitcount.itsvg.in)
 
+<img width="1882" height="902" alt="Screenshot_27-12-2026_152515_adiverma8089-maker github io" src="https://github.com/user-attachments/assets/bcb3b047-cdbf-4dde-b765-90b8880ea484" />
+
+
 ## 🌐 [See My Portfolio](https://adiverma8089-maker.github.io)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
